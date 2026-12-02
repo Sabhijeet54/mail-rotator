@@ -59,6 +59,6 @@ export async function middleware(req) {
 }
 
 export const config = {
-  // Cron and SMTP relay endpoints have their own secret checks.
-  matcher: ['/((?!api/cron|api/smtp-relay|_next/static|_next/image|favicon.ico).*)'],
+  // Cron and SMTP relay endpoints have their own secret checks; unsubscribe links are signed per recipient.
+  matcher: ['/((?!api/cron|api/smtp-relay|api/unsubscribe|_next/static|_next/image|favicon.ico).*)'],
 };

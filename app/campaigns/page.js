@@ -386,6 +386,7 @@ export default function CampaignsPage() {
           <div className="hint">
             Placeholders: <code>{'{first_name}'}</code> <code>{'{last_name}'}</code> <code>{'{name}'}</code> <code>{'{email}'}</code> <code>{'{company}'}</code>,
             any extra file column as <code>{'{{column}}'}</code>. Fallback when empty: <code>{'{first_name|there}'}</code>.
+            <br />Spintax (subject and message): <code>{'{Hi|Hello|Hey}'}</code> picks one option at random for each person, so no two mails are identical.
             <br />Upload an <code>.html</code> file to use it as the message, or a CSV / Excel with <code>subject</code> and <code>body</code> columns
             to load many at once. Several message versions are separated by a line of <code>=====</code>; each person gets one.
             If there are as many versions as subjects, row 1's subject goes with row 1's body, and so on.
